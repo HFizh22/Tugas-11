@@ -1,4 +1,4 @@
-# ScholarSync – Tugas 11 (Anggota 2)
+# ScholarSync Tugas 11_Awan
 
 Starter implementasi frontend dan backend berdasarkan aplikasi Student Task Management System pada Tugas 9.
 
